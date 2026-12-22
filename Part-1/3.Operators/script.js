@@ -105,4 +105,4 @@
 // condition ? true hui ka : false hui ka code
 
 
-1>2 ? console.log( "True" ): console.log("False");//=false ka code run here
+1>2 ? console.log( "True" ): console.log("False");//=false ka  code run here
